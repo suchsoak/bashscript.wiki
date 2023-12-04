@@ -6,31 +6,14 @@
 Para obter informações sobre localização foi utilizado o curl junto como o ipinfo.io
 
 ```sh
-
-@echo.
-@echo IP:
-@echo.
-curl -s ipinfo.io/ip 
-@echo.
-@echo.
-@echo Cidade:
-
-@echo.
-
-curl -s ipinfo.io/city
-
-@echo.
-
-@echo Codigo-Postal:
-@echo.
-curl -s ipinfo.io/postal
-@echo.
-@echo Pais:
-@echo.
-curl -s ipinfo.io/country
-@echo.
-@echo --------------------
-
+curl -s ipinfo.io | findstr "ip"
+curl -s ipinfo.io | findstr "country"
+curl -s ipinfo.io | findstr "region"
+curl -s ipinfo.io | findstr "postal"
+curl -s ipinfo.io | findstr "city"
+curl -s ipinfo.io | findstr "hostname"
+curl -s ipinfo.io | findstr "loc"
+curl -s ipinfo.io | findstr "org"
 ```
 
 # O curl
